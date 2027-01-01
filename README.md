@@ -34,18 +34,22 @@ class Aadi:
 
 ## 🛠️ Tech Arsenal
 
-<p align="center">
-  <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,php&theme=dark" alt="Python, Java, C, C++, JavaScript, PHP" />
-</p>
-<p align="center">
-  <b>Web &amp; Database</b><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,mysql&theme=dark" alt="HTML, CSS, React, Node.js, MySQL" />
-</p>
-<p align="center">
-  <b>Tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Git, GitHub, Linux" />
-</p>
+\<p align="center">   \<b>💻 Programming Languages\</b>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,php,html,css,bash&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,php,html,css,bash\&theme=dark)" alt="Programming Languages" /> \</p>
+
+\<p align="center">   \<b>🌐 Frontend Development\</b>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,threejs,vite&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,threejs,vite\&theme=dark)" alt="Frontend Technologies" /> \</p>
+
+\<p align="center">   \<b>⚙️ Backend Development\</b>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,flask,prisma&theme=dark](https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,flask,prisma\&theme=dark)" alt="Backend Technologies" /> \</p>
+
+\<p align="center">   \<b>🗄️ Databases & Storage\</b>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,supabase,firebase&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,supabase,firebase\&theme=dark)" alt="Databases and Storage" /> \</p>
+
+\<p align="center">   \<b>🤖 AI, Machine Learning & Data Science\</b>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn\&theme=dark)" alt="AI and Machine Learning" />   \<br/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge\&logoColor=white)" /> \</p>
+
+\<p align="center">   \<b>☁️ Cloud, DevOps & Infrastructure\</b>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,nginx,githubactions,git&theme=dark](https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,nginx,githubactions,git\&theme=dark)" alt="Cloud and DevOps" /> \</p>
+
+\<p align="center">   \<b>🔧 Developer Tools & Platforms\</b>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,npm,pnpm&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,npm,pnpm\&theme=dark)" alt="Developer Tools" /> \</p>
+
+\<p align="center">   \<b>🧪 Other Technologies\</b>\<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,cmake&theme=dark](https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,cmake\&theme=dark)" alt="Other Technologies" />   \<br/>   \<img src="[https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Prisma%20ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white](https://img.shields.io/badge/Prisma%20ORM-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge](https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" /> \</p>
+
 
 ## 📊 GitHub Analytics
 
