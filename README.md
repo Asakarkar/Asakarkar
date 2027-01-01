@@ -34,38 +34,9 @@ $ echo "Code. Break. Fix. Repeat."
 ```
 
 ## 🚀 About Me
-
 <img align="right" src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif" width="300" alt="Coding animation" />
 
-```python
-class Aadi:
-    role = "CSE Student | Full Stack Developer"
-
-    languages = [
-        "C", "C++", "Java",
-        "Python", "JavaScript", "TypeScript"
-    ]
-
-    learning = [
-        "Data Structures & Algorithms",
-        "Backend Engineering",
-        "Machine Learning",
-        "Artificial Intelligence"
-    ]
-
-    interests = [
-        "Full Stack Development",
-        "System Design",
-        "Computer Vision",
-        "Cloud Computing"
-    ]
-
-    goal = "Build scalable, impactful technology"
-
-    fun_fact = "I break code... then fix it with style"
-```
-
-- 🔭 Building real-world projects and exploring new technologies.
+- 🔭 Building real-world projects and exploring new technologies. 
 - 🌱 Exploring AI/ML, backend engineering and scalable applications.
 - 💡 Interested in solving real-world problems through technology.
 - 🎯 Constantly improving my DSA and software development skills.
@@ -129,14 +100,6 @@ class Aadi:
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,50:1AF7FF,100:0F2027&height=3" width="100%" alt="" />
 
 ## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Asakarkar&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asakarkar&theme=tokyonight" width="98%" alt="Profile details" />
-</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Asakarkar&theme=tokyonight" width="48%" alt="GitHub statistics" />
